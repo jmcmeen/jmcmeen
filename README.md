@@ -20,8 +20,8 @@ Bioacoustics & machine-learning researcher · software engineer · educator
 |  | [terrana](https://github.com/jmcmeen/terrana) | Zero-config spatial API server in Rust |
 |  | [gq-terminal](https://github.com/jmcmeen/gq-terminal) | GQ GMC Geiger counter library |
 |  | [riffy](https://github.com/jmcmeen/riffy) | RIFF file parser in Python |
-| Data | [etn-sar](https://github.com/jmcmeen/etn-sar) | Herpetofauna of Steele Creek Park analyses [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24454360.svg)](https://doi.org/10.5281/zenodo.24454360) |
-|  | [appalachian-sar](https://github.com/jmcmeen/appalachian-sar) | Amphibians in the Southern Appalachians analyses [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24454362.svg)](https://doi.org/10.5281/zenodo.24454362) |
+| Data | [etn-sar](https://github.com/jmcmeen/etn-sar) | Herpetofauna of Steele Creek Park analyses  |
+|  | [appalachian-sar](https://github.com/jmcmeen/appalachian-sar) | Amphibians in the Southern Appalachians analyses  |
 |  | [bioamla-datasets](https://github.com/jmcmeen/bioamla-datasets) | Curated bioacoustics datasets |
 | Teaching | [frogs-of-steele-creek](https://github.com/jmcmeen/frogs-of-steele-creek) | Ecology & bioacoustics |
 |  | [intro-programming-concepts-csharp](https://github.com/jmcmeen/intro-programming-concepts-csharp) | Intro programming in C# |
